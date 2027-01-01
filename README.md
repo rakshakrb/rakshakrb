@@ -10,7 +10,7 @@
 <br />
 
 <!-- ==================== MARVEL HERO VISUAL ==================== -->
-<img src="https://media1.tenor.com/m/GDMYjwgFzRUAAAAC/iron-man-sped-up.gif" width="460" alt="Iron Man HUD — Arc Reactor Systems Online" />
+<img src="./assets/iron-man-hero.gif" width="460" alt="Iron Man — I Am Iron Man Edit" />
 
 <br /><br />
 

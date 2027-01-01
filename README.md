@@ -1,7 +1,7 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:E62429,100:F0B90B&height=210&section=header&text=Rakshak%20Batagurki&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CS%20%26%20AI%20%40%20IIIT%20Lucknow%20%7C%20Stark%20Industries%20Division&descSize=19&descAlignY=60&descColor=00D4FF&stroke=0D1117&strokeWidth=1" alt="Rakshak Batagurki Marvel Wave Banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:E62429,100:F0B90B&height=210&section=header&text=Rakshak%20Batagurki&fontSize=54&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=B.Tech%20CS%20%26amp%3B%20AI%20%40%20IIIT%20Lucknow%20%7C%20Stark%20Industries%20Division&descSize=19&descAlignY=62&stroke=0D1117&strokeWidth=1" alt="Rakshak Batagurki Marvel Wave Banner" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=21&duration=2800&pause=900&color=F0B90B&center=true&vCenter=true&multiline=false&width=760&height=45&lines=CS+%26+AI+%40+IIIT+Lucknow+%7C+CGPA%3A+8.33;Full-Stack+%26+AI%2FML+Builder;Competitive+Programmer+%E2%80%A2+CF+Specialist+(1452);CodeChef+3-Star+(1686)+%E2%80%A2+LeetCode+(1572);Open-Source+LLM+Quantization+%26+Backend+Systems" alt="Typing SVG" />
